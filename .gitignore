@@ -1,0 +1,27 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+# never commit: models, APKs, libraries, signing keys, recordings
+*.aar
+*.apk
+*.aab
+*.onnx
+*.jks
+*.keystore
+*.wav
+*.p12
+keystore.properties
+signing.properties
+.env
+/models/
+
+# kept on the developer's own computer: working notes, agent instructions, machine-specific test scripts
+/_notes/
+/AGENTS.md
+/CLAUDE.md
+/.claude/
+/scripts/emulator-test/
