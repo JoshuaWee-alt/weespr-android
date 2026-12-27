@@ -116,4 +116,6 @@ Everything is under `app/src/main/java/com/joshua/weespr/`.
 - NVIDIA's Parakeet speech models, in the versions converted for sherpa-onnx
 - Kotlin and Jetpack Compose
 
-The library and models are separate downloads with their own licences.
+## Licence
+
+[MIT](LICENSE), for the code in this repo. The speech library and models are separate downloads with their own licences.
